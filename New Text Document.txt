@@ -1,0 +1,67 @@
+export default function GamingTradingPlatformUI() { return ( <div className="min-h-screen bg-black text-white p-4"> <div className="max-w-md mx-auto"> {/* Header */} <div className="flex items-center justify-between mb-6"> <div> <h1 className="text-3xl font-bold text-green-400">TradeX Play</h1> <p className="text-gray-400 text-sm">Gaming Trading Platform</p> </div> <div className="bg-green-500/20 px-4 py-2 rounded-2xl border border-green-500"> ₹12,450 </div> </div>
+
+{/* Banner */}
+    <div className="bg-gradient-to-r from-green-500 to-emerald-700 rounded-3xl p-6 mb-6 shadow-2xl">
+      <h2 className="text-2xl font-bold mb-2">Live Trading Arena</h2>
+      <p className="text-sm opacity-90 mb-4">
+        Buy, Sell & Earn Virtual Coins
+      </p>
+      <button className="bg-black text-green-400 px-5 py-3 rounded-2xl font-semibold">
+        Start Trading
+      </button>
+    </div>
+
+    {/* Market Cards */}
+    <div className="grid grid-cols-2 gap-4 mb-6">
+      <div className="bg-zinc-900 rounded-3xl p-4 border border-zinc-800">
+        <p className="text-gray-400 text-sm">Gold Coin</p>
+        <h3 className="text-xl font-bold mt-2">+12.5%</h3>
+        <button className="mt-4 bg-green-500 w-full py-2 rounded-xl font-semibold">
+          Buy
+        </button>
+      </div>
+
+      <div className="bg-zinc-900 rounded-3xl p-4 border border-zinc-800">
+        <p className="text-gray-400 text-sm">Diamond Token</p>
+        <h3 className="text-xl font-bold mt-2 text-red-400">-3.2%</h3>
+        <button className="mt-4 bg-red-500 w-full py-2 rounded-xl font-semibold">
+          Sell
+        </button>
+      </div>
+    </div>
+
+    {/* Leaderboard */}
+    <div className="bg-zinc-900 rounded-3xl p-5 mb-6 border border-zinc-800">
+      <h2 className="text-xl font-bold mb-4 text-green-400">Top Players</h2>
+
+      <div className="space-y-3">
+        <div className="flex items-center justify-between bg-zinc-800 p-3 rounded-2xl">
+          <span>Player_X</span>
+          <span className="text-green-400">₹54,000</span>
+        </div>
+
+        <div className="flex items-center justify-between bg-zinc-800 p-3 rounded-2xl">
+          <span>ShadowKing</span>
+          <span className="text-green-400">₹42,300</span>
+        </div>
+
+        <div className="flex items-center justify-between bg-zinc-800 p-3 rounded-2xl">
+          <span>ProTrader</span>
+          <span className="text-green-400">₹31,700</span>
+        </div>
+      </div>
+    </div>
+
+    {/* Bottom Navigation */}
+    <div className="fixed bottom-4 left-0 right-0 flex justify-center">
+      <div className="bg-zinc-900 border border-zinc-700 rounded-full px-6 py-3 flex gap-8 shadow-2xl">
+        <button className="text-green-400 font-semibold">Home</button>
+        <button className="text-gray-400">Market</button>
+        <button className="text-gray-400">Wallet</button>
+        <button className="text-gray-400">Profile</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+) }
